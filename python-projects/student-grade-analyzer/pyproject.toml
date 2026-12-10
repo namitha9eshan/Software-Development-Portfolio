@@ -1,0 +1,17 @@
+[project]
+name = "student-grade-analyzer"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "namitha9eshan", email = "namithaeshanpethiyagoda@gmail.com" }
+]
+requires-python = ">=3.14"
+dependencies = []
+
+[project.scripts]
+student-grade-analyzer = "student_grade_analyzer:main"
+
+[build-system]
+requires = ["uv_build>=0.12.10,<0.13.0"]
+build-backend = "uv_build"
