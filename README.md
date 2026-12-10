@@ -1,4 +1,5 @@
 # Software Engineering Portfolio
+![Python](https://img.shields.io/badge/Python-blue?logo=python&logoColor=white)
 
 A collection of software development projects built to develop and demonstrate practical engineering skills.
 
