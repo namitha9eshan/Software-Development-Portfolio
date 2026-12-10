@@ -1,5 +1,7 @@
 # Software Engineering Portfolio
 ![Python](https://img.shields.io/badge/Python-blue?logo=python&logoColor=white)
+![Status](https://img.shields.io/badge/Status-In_Development-orange)
+![License](https://img.shields.io/badge/License-MIT-green)
 
 A collection of software development projects built to develop and demonstrate practical engineering skills.
 
