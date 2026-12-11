@@ -10,29 +10,39 @@ students = {"Namitha" : [65, 54, 88],
 average_marks = {}
 
 # 1. Calculating the students average.
+print("                                             ")
 print("------- Average marks of all studnets -------")
+print("                                             ")
 for key, value in students.items():
     average_mark = round(sum(value)/len(value),2)
     print(f"{key} : {average_mark}")
     average_marks[key] = average_mark
 
 print("----------------------------------------------")
-print("Average marks of each student")
+print("                                              ")
+print("--------Average marks of each student---------")
+print("                                              ")
 print(average_marks)
 print("----------------------------------------------")
 
 
 # 2. Determine whether each student passed or failed
-print("----------------------------------------------")
-print("Pass or Fail Students")
-print("----------------------------------------------")
+print("                                              ")
+print("------------Pass or Fail Students-------------")
+print("                                              ")
 
 for key, value in average_marks.items():
     if value >= 50:
-        print(f"{key} passed the exam")
+        print(f"{key} : {value} - Pass")
     else:
-        print(f"{key} failed the exam")
+        print(f"{key} : {value} - Fail")
+print("----------------------------------------------")
 
-# 3. Finding the highest performing student 
-
+# 3. Finding the highest performing student
+print("                                              ")
+print("---------------Top Student--------------------")
+print("                                              ") 
+top_student, top_average_marks = max(average_marks.items())
+print(f"Top Student : {top_student} : {top_average_marks}")
+print("----------------------------------------------")
 
