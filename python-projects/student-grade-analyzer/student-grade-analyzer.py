@@ -46,3 +46,13 @@ top_student, top_average_marks = max(average_marks.items())
 print(f"Top Student : {top_student} : {top_average_marks}")
 print("----------------------------------------------")
 
+# 4. Finding the class average 
+print("                                              ")
+print("---------------Class Average--------------------")
+print("                                              ") 
+
+class_average = round(sum(average_marks.values())/len(average_marks.values()),2)
+print(f"Class_average : {class_average}")
+print("----------------------------------------------")
+
+# 5. 
