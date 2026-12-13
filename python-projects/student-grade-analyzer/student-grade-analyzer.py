@@ -8,7 +8,7 @@ students = {"Namitha" : [65, 54, 88],
             "Bhagya" : [55, 23, 98]}
 
 average_marks = {}
-
+grades = []
 # 1. Calculating the students average.
 print("                                             ")
 print("------- Average marks of all studnets -------")
@@ -34,8 +34,10 @@ print("                                              ")
 for key, value in average_marks.items():
     if value >= 50:
         print(f"{key} : {value} - Pass")
+        grades.append("Pass")
     else:
         print(f"{key} : {value} - Fail")
+        grades.append("fail")
 print("----------------------------------------------")
 
 # 3. Finding the highest performing student
@@ -55,4 +57,12 @@ class_average = round(sum(average_marks.values())/len(average_marks.values()),2)
 print(f"Class_average : {class_average}")
 print("----------------------------------------------")
 
-# 5. 
+# 5. Counting How many students have passed and How many failed
+counts = {}
+for grade in grades:
+    if grade in counts:
+        counts[grade] += 1
+    else:
+        counts[grade] = 1 
+
+print(counts)
