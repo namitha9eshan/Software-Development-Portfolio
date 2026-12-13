@@ -37,15 +37,15 @@ for key, value in average_marks.items():
         grades.append("Pass")
     else:
         print(f"{key} : {value} - Fail")
-        grades.append("fail")
+        grades.append("Fail")
 print("----------------------------------------------")
 
 # 3. Finding the highest performing student
 print("                                              ")
 print("---------------Top Student--------------------")
 print("                                              ") 
-top_student, top_average_marks = max(average_marks.items())
-print(f"Top Student : {top_student} : {top_average_marks}")
+top_student, top_average = max(average_marks.items(), key=lambda item: item[1])
+print(f"Top Student : {top_student} : {top_average}")
 print("----------------------------------------------")
 
 # 4. Finding the class average 
