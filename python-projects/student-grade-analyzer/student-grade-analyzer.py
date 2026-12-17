@@ -7,7 +7,16 @@ students = {"Namitha" : [65, 54, 88],
             "Vimarsha" : [77, 73, 93],
             "Bhagya" : [55, 23, 98]}
 
-average_marks = {}
+# 1. Calculating the average of each student and store it in a dictionary
+
+def student_average(students):
+    averages = {}
+    for name, marks in students.items():
+        average = sum(marks)/len(marks)
+        averages[name] = average
+    return averages  
+
+'''average_marks = {}
 grades = []
 # 1. Calculating the students average.
 print("                                             ")
@@ -65,4 +74,20 @@ for grade in grades:
     else:
         counts[grade] = 1 
 
-print(counts)
+print(counts)'''
+
+def main():
+    students = {"Namitha" : [65, 54, 88],
+            "Hashini" : [78, 67, 80],
+            "Dinethri" : [34, 23, 45], 
+            "Eshan" : [28, 36, 28],
+            "Vimarsha" : [77, 73, 93],
+            "Bhagya" : [55, 23, 98]
+            }
+    averages = student_average(students)
+
+    for name,average in averages.items():
+        print(f"{name} : {average: .2f}")
+
+if __name__ == "__main__":
+    main()
