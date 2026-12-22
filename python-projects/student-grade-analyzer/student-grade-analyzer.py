@@ -1,11 +1,11 @@
 # Student Grade Analyzer : This is the mini python project.
 
-students = {"Namitha" : [65, 54, 88],
+'''students = {"Namitha" : [65, 54, 88],
             "Hashini" : [78, 67, 80],
             "Dinethri" : [34, 23, 45], 
             "Eshan" : [28, 36, 28],
             "Vimarsha" : [77, 73, 93],
-            "Bhagya" : [55, 23, 98]}
+            "Bhagya" : [55, 23, 98]}'''
 
 # 1. Calculating the average of each student and store it in a dictionary
 
@@ -15,6 +15,24 @@ def student_average(students):
         average = sum(marks)/len(marks)
         averages[name] = average
     return averages  
+
+# 2. Determine if the student is passed or not 
+
+def assigned_results(averages, pass_mark):
+    grades = {}
+    for name , average in averages.items():
+        if average >= pass_mark:
+            grades[name] = 'Pass'
+        else:
+            grades[name] = "Fail"
+    return grades
+
+# 3. Finding the best performing student.
+
+def selecting_top_student(averages):
+    top_student, top_marks = max(averages.items(), key= lambda item : item[1])
+    return top_student, top_marks
+
 
 '''average_marks = {}
 grades = []
@@ -84,10 +102,19 @@ def main():
             "Vimarsha" : [77, 73, 93],
             "Bhagya" : [55, 23, 98]
             }
-    averages = student_average(students)
-
+    averages = student_average(students) #Store the each students average.
     for name,average in averages.items():
-        print(f"{name} : {average: .2f}")
+        print(f"{name} : {average:.2f}")
+
+    results = assigned_results(averages,50) #Store results of each student
+    print(results)
+
+    best_perfomance = selecting_top_student(averages)
+    best_student, best_marks = best_perfomance
+    print(f"Best student : {best_student} with {best_marks} of average.")
+
+        
+
 
 if __name__ == "__main__":
     main()
