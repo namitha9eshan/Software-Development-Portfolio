@@ -2,6 +2,13 @@
 
 print(students.items())'''
 
-marks = {'namitha' : 23, 'john' : 34, 'sam' : 5}
+'''marks = {'namitha' : 23, 'john' : 34, 'sam' : 5}
 top_student, top_marks  = max(marks.items(), key= lambda item: item[1])
-print(top_student, top_marks)
+print(top_student, top_marks)'''
+
+box = {}
+box["apple"] = 0
+box["apple"] = box["apple"] + 1
+print(box)
+
+    

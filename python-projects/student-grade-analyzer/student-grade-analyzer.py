@@ -41,16 +41,24 @@ def worst_performing_student(averages):
 
 def calculate_class_average(averages):
     return sum(averages.values())/len(averages)
+
+# 6. Calculating how many pass and fail
+
+def count_results(results):
+    result_counts = {"Pass" : 0, "Fail" :0}
+    for result in results.values():
+        if result == "Pass":
+            result_counts["Pass"] += 1
+        elif result == "Fail":
+            result_counts["Fail"] += 1
+    return result_counts 
+
+
+    
+
+
+
 '''
-# 4. Finding the class average 
-print("                                              ")
-print("---------------Class Average--------------------")
-print("                                              ") 
-
-class_average = round(sum(average_marks.values())/len(average_marks.values()),2)
-print(f"Class_average : {class_average}")
-print("----------------------------------------------")
-
 # 5. Counting How many students have passed and How many failed
 counts = {}
 for grade in grades:
@@ -65,7 +73,7 @@ def main():
     students = {"Namitha" : [65, 54, 88],
             "Hashini" : [78, 67, 80],
             "Dinethri" : [34, 23, 45], 
-            "Charith" : [28, 36, 28],
+            "Eshan" : [28, 36, 28],
             "Vimarsha" : [77, 73, 93],
             "Bhagya" : [55, 23, 98]
             }
@@ -77,13 +85,17 @@ def main():
     print(results)
 
     best_student, best_average = top_performing_student(averages) #Store the details of a best performing stundet as a tuple 
-    print(f"Best student : {best_student} with {best_average} of average.")
+    print(f"Best student : {best_student} with {best_average:.2f} of average.")
 
     worst_student, worst_average = worst_performing_student(averages)
     print(f"Worst Student : {worst_student} with {worst_average:.2f} ")
 
     class_average = calculate_class_average(averages)
     print(f"The Class Average : {class_average:.2f}")
+
+    counts = count_results(results)
+    print(counts)
+    
         
 
 
