@@ -1,12 +1,5 @@
 # Student Grade Analyzer : This is the mini python project.
 
-'''students = {"Namitha" : [65, 54, 88],
-            "Hashini" : [78, 67, 80],
-            "Dinethri" : [34, 23, 45], 
-            "Eshan" : [28, 36, 28],
-            "Vimarsha" : [77, 73, 93],
-            "Bhagya" : [55, 23, 98]}'''
-
 # 1. Calculating the average of each student and store it in a dictionary
 
 def student_average(students):
@@ -58,16 +51,7 @@ def count_results(results):
 
 
 
-'''
-# 5. Counting How many students have passed and How many failed
-counts = {}
-for grade in grades:
-    if grade in counts:
-        counts[grade] += 1
-    else:
-        counts[grade] = 1 
 
-print(counts)'''
 
 def main():
     students = {"Namitha" : [65, 54, 88],
