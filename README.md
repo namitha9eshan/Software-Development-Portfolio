@@ -11,6 +11,8 @@ A collection of software development projects built to develop and demonstrate p
  | Project | Description | Status | 
  |---|---|---| 
  | [Student Grade Analyzer](./python-projects/student-grade-analyzer/) | Analyze student academic using Python | Completed | 
+ |---|---|---|
+ | [Transaction Watchdog](./transaction-watchdog/) | Analyze transactions and flag suspicous activities | In-progress |  
 
 
 
